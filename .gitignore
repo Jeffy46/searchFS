@@ -1,0 +1,26 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Environment variables and secrets
+.env
+.env.local
+*.pem
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+tmp/
+temp/
+
+# Dependencies and build outputs
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
